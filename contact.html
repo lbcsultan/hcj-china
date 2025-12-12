@@ -4,41 +4,74 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>웹프로그래밍 데모</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- 메뉴 -->
-    <nav class="navbar">
-      <div class="container">
-        <div class="logo">WebDemo</div>
-        <ul class="nav">
-          <li>
-            <a href="index.html">Home</a>
-          </li>
-          <li>
-            <a href="about.html">About</a>
-          </li>
-          <li>
-            <a href="contact.html">Contact</a>
-          </li>
-        </ul>
-      </div>
-    </nav>
+    <div class="bg-gradient">
+      <nav class="navbar">
+        <div class="container">
+          <div class="logo">WebDemo</div>
+          <ul class="nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
 
-    <!-- 메인 섹션  -->
-    <section class="main">
-      <div class="container">
-        <h1>Contact</h1>
+      <main class="page">
+        <section class="hero container">
+          <div class="hero-content">
+            <p class="eyebrow">Contact</p>
+            <h1>Prof. Byoungcheon Lee</h1>
+            <p class="lede">
+              언제든 강의, 프로젝트, 연구 협업 관련 문의를 남겨주세요. 가능한 한 빠르게 답변드리겠습니다.
+            </p>
 
-        <h3>Prof. Byoungcheon Lee</h3>
+            <div class="resource-links">
+              <a class="pill" href="http://cris.joongbu.ac.kr" target="_blank">연구실 홈페이지</a>
+              <a class="pill" href="about.html">About 페이지</a>
+            </div>
+          </div>
 
-        <p>전화: 010-0000-0000</p>
-        <p>
-          홈페이지: <a href="http://cris.joongbu.ac.kr ">cris.joongbu.ac.kr </a>
-        </p>
-        <p>이메일: aaa@bbb.com</p>
-      </div>
-    </section>
+          <div class="card info-card">
+            <div class="card-head">
+              <div>
+                <p class="overline">Get in touch</p>
+                <h3>연락처</h3>
+              </div>
+              <span class="badge">Open</span>
+            </div>
+            <div class="info-list">
+              <div class="info-item">
+                <span class="label">전화</span>
+                <span class="value">010-0000-0000</span>
+              </div>
+              <div class="info-item">
+                <span class="label">이메일</span>
+                <a class="value" href="mailto:aaa@bbb.com">aaa@bbb.com</a>
+              </div>
+              <div class="info-item">
+                <span class="label">홈페이지</span>
+                <a class="value" href="http://cris.joongbu.ac.kr" target="_blank"
+                  >cris.joongbu.ac.kr</a
+                >
+              </div>
+              <div class="info-item">
+                <span class="label">위치</span>
+                <span class="value">중부대학교</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
 
     <script src="main.js"></script>
   </body>

@@ -4,72 +4,114 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>웹프로그래밍 데모</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- 메뉴 -->
-    <nav class="navbar">
-      <div class="container">
-        <div class="logo">WebDemo</div>
-        <ul class="nav">
-          <li>
-            <a href="index.html">Home</a>
-          </li>
-          <li>
-            <a href="about.html">About</a>
-          </li>
-          <li>
-            <a href="contact.html">Contact</a>
-          </li>
-        </ul>
-      </div>
-    </nav>
-
-    <!-- 메인 섹션  -->
-    <section class="main">
-      <div class="container">
-        <h1>웹프로그래밍 (Web Programming)</h1>
-
-        <h3>
-          웹 개발자를 위한 온라인 매뉴얼:
-          <a href="https://www.w3schools.com/">W3Schools</a>
-          <a href="https://developer.mozilla.org/ko/">MDN</a>
-        </h3>
-
-        <p>
-          웹프로그래밍의 3가지 기본 요소:
-          <a href="https://www.w3schools.com/html/default.asp">HTML</a>
-          <a href="https://www.w3schools.com/css/default.asp">CSS</a>
-          <a href="https://www.w3schools.com/js/default.asp">Javascript</a>
-        </p>
-
-        <h3>현재시간: <span id="time"></span></h3>
-
-        <hr />
-
-        <p>
-          배경색 바꾸기:
-          <button onclick="pink()">Pink</button>
-          <button onclick="lightblue()">Lightblue</button>
-          <button onclick="yellow()">Yellow</button>
-          <button onclick="linen()">Linen</button>
-        </p>
-
-        <p>
-          배워봅시다:
-          <button onmouseover="showhtml()" onmouseout="hide()">HTML5</button>
-          <button onmouseover="showcss()" onmouseout="hide()">CSS3</button>
-          <button onmouseover="showjs()" onmouseout="hide()">Javascript</button>
-        </p>
-
-        <hr />
-        <br />
-        <div>
-          <img id="fig" height="200px" />
-          <p id="desc"></p>
+    <div class="bg-gradient" id="app">
+      <nav class="navbar">
+        <div class="container">
+          <div class="logo">WebDemo</div>
+          <ul class="nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
         </div>
-      </div>
-    </section>
+      </nav>
+
+      <main class="page">
+        <section class="hero container">
+          <div class="hero-content">
+            <p class="eyebrow">Modern Web Playground</p>
+            <h1>웹프로그래밍 (Web Programming)</h1>
+            <p class="lede">
+              HTML, CSS, Javascript를 바로 체험하며 익히는 미니 샌드박스입니다.
+              필요한 링크를 빠르게 확인하고, 인터랙션을 통해 주요 개념을 맛보세요.
+            </p>
+
+            <div class="resource-links">
+              <a class="pill" href="https://www.w3schools.com/" target="_blank"
+                >W3Schools</a
+              >
+              <a class="pill" href="https://developer.mozilla.org/ko/" target="_blank"
+                >MDN</a
+              >
+              <a class="pill" href="https://www.w3schools.com/html/default.asp" target="_blank"
+                >HTML</a
+              >
+              <a class="pill" href="https://www.w3schools.com/css/default.asp" target="_blank"
+                >CSS</a
+              >
+              <a class="pill" href="https://www.w3schools.com/js/default.asp" target="_blank"
+                >Javascript</a
+              >
+            </div>
+
+            <div class="time-chip">
+              <span class="label">현재시간</span>
+              <span id="time"></span>
+            </div>
+          </div>
+
+          <div class="panel-grid">
+            <div class="card">
+              <div class="card-head">
+                <div>
+                  <p class="overline">Playground</p>
+                  <h3>배경색 바꾸기</h3>
+                </div>
+                <span class="badge">Live</span>
+              </div>
+              <p class="card-sub">
+                버튼을 눌러 즉시 배경색을 전환해보세요.
+              </p>
+              <div class="chip-row">
+                <button class="chip" onclick="pink()">Pink</button>
+                <button class="chip" onclick="lightblue()">Lightblue</button>
+                <button class="chip" onclick="yellow()">Yellow</button>
+                <button class="chip" onclick="linen()">Linen</button>
+                <button class="chip reset" onclick="resetBackground()">Reset</button>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <div>
+                  <p class="overline">Hover to learn</p>
+                  <h3>배워봅시다</h3>
+                </div>
+                <span class="badge ghost">Tooltips</span>
+              </div>
+              <p class="card-sub">
+                버튼 위에 올려보면 이미지와 설명이 나타납니다.
+              </p>
+              <div class="chip-row">
+                <button class="chip ghost" onmouseover="showhtml()" onmouseout="hide()">
+                  HTML5
+                </button>
+                <button class="chip ghost" onmouseover="showcss()" onmouseout="hide()">
+                  CSS3
+                </button>
+                <button class="chip ghost" onmouseover="showjs()" onmouseout="hide()">
+                  Javascript
+                </button>
+              </div>
+
+              <div class="preview">
+                <img id="fig" alt="Preview" />
+                <p id="desc"></p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
 
     <script src="main.js"></script>
   </body>

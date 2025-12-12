@@ -4,40 +4,64 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>웹프로그래밍 데모</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <!-- 메뉴 -->
-    <nav class="navbar">
-      <div class="container">
-        <div class="logo">WebDemo</div>
-        <ul class="nav">
-          <li>
-            <a href="index.html">Home</a>
-          </li>
-          <li>
-            <a href="about.html">About</a>
-          </li>
-          <li>
-            <a href="contact.html">Contact</a>
-          </li>
-        </ul>
-      </div>
-    </nav>
+    <div class="bg-gradient">
+      <nav class="navbar">
+        <div class="container">
+          <div class="logo">WebDemo</div>
+          <ul class="nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
 
-    <!-- 메인 섹션  -->
-    <section class="main">
-      <div class="container">
-        <h1>About</h1>
+      <main class="page">
+        <section class="hero container">
+          <div class="hero-content">
+            <p class="eyebrow">About</p>
+            <h1>Prof. Byoungcheon Lee</h1>
+            <p class="lede">
+              중부대학교 정보보호학과 이병천 교수입니다. 웹프로그래밍을 중심으로
+              실습형 강의를 진행하며, 학생들이 최신 웹 트렌드와 기본기를 모두 갖추도록 돕습니다.
+            </p>
 
-        <h3>Prof. Byoungcheon Lee</h3>
+            <div class="resource-links">
+              <a class="pill" href="http://cris.joongbu.ac.kr" target="_blank">연구실 홈페이지</a>
+              <a class="pill" href="contact.html">Contact 페이지</a>
+            </div>
+          </div>
 
-        <img src="img/photo.png" alt="photo" height="200px" />
-
-        <p>중부대학교 정보보호학과 이병천 교수입니다.</p>
-        <p>웹프로그래밍 강의를 진행합니다.........</p>
-      </div>
-    </section>
+          <div class="card profile-card">
+            <div class="card-head">
+              <div>
+                <p class="overline">Instructor</p>
+                <h3>이병천 교수</h3>
+              </div>
+              <span class="badge ghost">Web Programming</span>
+            </div>
+            <img class="profile-img" src="img/photo.png" alt="Prof. Byoungcheon Lee" />
+            <p class="card-sub">
+              보안과 웹 분야를 아우르며, 학생들이 스스로 만들고 실험하는 경험을 강조합니다.
+            </p>
+            <div class="chip-row">
+              <span class="chip ghost">정보보호학과</span>
+              <span class="chip ghost">Project-based</span>
+              <span class="chip ghost">Mentoring</span>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
 
     <script src="main.js"></script>
   </body>
